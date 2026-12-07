@@ -19,7 +19,7 @@
 
 ---
 
-#### Now: Virkid
+#### Now: Vikird
 
 <sub>Platform, backend and security lead on a client's early-stage product, on contract.</sub>
 
