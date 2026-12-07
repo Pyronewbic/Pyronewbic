@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Kanishka Nambiar: builds and agent actions pass an admission gate before reaching the runtime">
+  <img src="assets/banner-light.svg" width="100%" alt="Kanishka Nambiar banner: a build pipeline and an agent lane meeting an admission gate">
 </picture>
 
 <br>
@@ -23,11 +23,11 @@
 
 <sub>Platform, backend and security lead on a client's early-stage product, on contract.</sub>
 
-- **Supply chain:** GCP in Terraform on zero-CVE Wolfi images, KMS-signed and SLSA-attested, Binary Authorization enforced at admission, deployed by digest.
-- **AppSec from zero:** audit against OWASP's web, LLM and agentic Top 10s; Semgrep, osv-scanner, Grype and ZAP in CI into DefectDojo with fix SLAs; a burn-down that cleared every open dependency advisory and critical/high image CVE.
-- **AI ops harness:** an MCP server (34 tools) that diagnoses from read-only sources and writes only through real service methods, behind a blast-radius preview, two-person approval and fail-closed audit. Plus 8 multi-agent review workflows, every finding adversarially verified.
-- **In-app LLM assistant:** its tools call the app's own API, so it can do less than a user can, never more.
-- **Backend:** NestJS/TypeScript with layered authorization (OIDC at the gateway, RBAC across 4 role tiers, per-tenant checks), chat encrypted at rest with key rotation, and video behind short-lived signed CDN URLs (11x faster median start on 3G).
+- **Supply chain:** GCP in Terraform on zero-CVE Wolfi images. Images are KMS-signed and SLSA-attested, Binary Authorization blocks anything unsigned at admission, and deploys go by digest.
+- **AppSec:** there was no program, so I built one: an audit against OWASP's web, LLM and agentic Top 10s, then Semgrep, osv-scanner, Grype and ZAP in CI feeding DefectDojo with fix SLAs. Cleared every open dependency advisory (a few under documented, time-limited exceptions) and every critical/high image CVE.
+- An MCP ops server (34 tools) that agents use to triage incidents. It reads only from read-only sources and can only write through the app's real service methods. Every write shows a blast-radius preview and needs a second person's approval, and if it can't be logged, it doesn't run. The team's review and release process runs as 8 multi-agent workflows, including an OWASP-mapped security review.
+- **In-app LLM assistant:** its tools call the app's own API, so it can never do more than the user it's acting for. Answers without tool evidence become "don't know", and quality is gated by a 100-case eval set plus shadow scoring of live replies.
+- On the backend: NestJS/TypeScript with layered authorization (OIDC at the gateway, RBAC across 4 role tiers, per-tenant checks), chat encrypted at rest with key rotation, and video behind short-lived signed CDN URLs (11x faster median start on 3G).
 
 #### Building
 
@@ -44,16 +44,16 @@ Run any project or coding agent in a non-root container behind a default-deny eg
 </td>
 <td width="33%" valign="top">
 
-**[deskpuck](https://github.com/Pyronewbic/deskpuck)**<br><sub>`Rust` `BLE` `macOS / Windows / Linux`</sub>
+**[deskpuck](https://github.com/Pyronewbic/deskpuck)**<br><sub>`Rust` `Swift` `BLE` `macOS / Windows / Linux`</sub>
 
-A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user; downloads verify with `gh attestation verify`.
+A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. Releases carry build attestations, minisign-signed checksums and signed tags, and the self-updater installs nothing without the embedded key's signature.
 
 </td>
 <td width="33%" valign="top">
 
 **[casecomp](https://github.com/Pyronewbic/casecomp)**<br><sub>`Node` `Cloud Run` `Sigstore`</sub>
 
-Pokemon TCG research API. apko base image, SBOM + Grype + CodeQL on every PR, cosign-signed images gated by Binary Authorization.
+Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an SBOM, Grype and CodeQL, and the cosign-signed images have to clear Binary Authorization.
 
 </td>
 </tr>
@@ -112,17 +112,17 @@ Pokemon TCG research API. apko base image, SBOM + Grype + CodeQL on every PR, co
 
 #### Earlier
 
-**Chainguard** (contract): FIPS and non-FIPS zero-CVE images across 20+ Wolfi packages.
+**Freelance, 2023-25**: zero-CVE FIPS and non-FIPS images across 20+ Wolfi packages for Chainguard. For Swym, rebuilt Clojure images on Wolfi and moved apps from spot VMs to Kubernetes with ArgoCD (50% lower operating cost). Also a serverless CI/CD on ECS Fargate that cut infrastructure cost by 60%.
 
-**Deloitte Digital**: 5+ years, rising to DevSecOps lead for banking, government and healthcare clients. Standardized pipelines across monorepos (400% delivery efficiency improvement) and built the infrastructure behind Sanjeevani Pariyojana, a COVID-era healthcare platform on EKS at a 99.99% SLO.
+**Deloitte Digital, 2018-23**: rose to DevSecOps lead for banking, government and healthcare clients. Cut new-project pipeline onboarding from days to hours with golden repos and standard CI/CD templates, and built the infrastructure behind Sanjeevani Pariyojana, a COVID-era healthcare platform on EKS at a 99.99% SLO.
 
 </td>
 <td width="50%" valign="top">
 
 #### Speaking
 
-- Guest speaker, 10th World DevOps Summit, Bengaluru
-- Guest speaker, 9th World DevOps Summit, Bengaluru
+- "0 CVE Images and Supply Chain Security with Chainguard", 10th World DevOps Summit, Bengaluru
+- "DevSecOps: How to Implement Secure Practices in CI/CD Pipelines, as well as Cluster Monitoring Tools", 9th World DevOps Summit, Bengaluru
 
 <sub>When bored: k3s on a Nintendo Switch. Under the hood it's just an ARM box with a screen.</sub>
 
