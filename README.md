@@ -1,1 +1,139 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Kanishka Nambiar: builds and agent actions pass an admission gate before reaching the runtime">
+</picture>
 
+<br>
+
+<div align="center">
+
+<b>Hey, I'm Kan.</b> 9 years in DevSecOps and supply chain security
+
+<i>"If a control can't block a deploy or fail a pipeline, it isn't a control yet."</i>
+
+<a href="https://x.com/Kantalkstech">X / Twitter</a> | <a href="https://www.linkedin.com/in/kanishka-nambiar/">LinkedIn</a>
+
+<sub>Open to Lead and Staff roles in platform, AppSec or supply chain security (remote, or hybrid for the right team)</sub>
+
+</div>
+
+---
+
+#### Now: Virkid
+
+<sub>Platform, backend and security lead on a client's early-stage product, on contract.</sub>
+
+- **Supply chain:** GCP in Terraform on zero-CVE Wolfi images, KMS-signed and SLSA-attested, Binary Authorization enforced at admission, deployed by digest.
+- **AppSec from zero:** audit against OWASP's web, LLM and agentic Top 10s; Semgrep, osv-scanner, Grype and ZAP in CI into DefectDojo with fix SLAs; a burn-down that cleared every open dependency advisory and critical/high image CVE.
+- **AI ops harness:** an MCP server (34 tools) that diagnoses from read-only sources and writes only through real service methods, behind a blast-radius preview, two-person approval and fail-closed audit. Plus 8 multi-agent review workflows, every finding adversarially verified.
+- **In-app LLM assistant:** its tools call the app's own API, so it can do less than a user can, never more.
+
+#### Building
+
+<sub>Lately: how to let AI agents touch real systems without it ending in disaster.</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[Sluice](https://github.com/Pyronewbic/Sluice)**<br><sub>`Shell` `containers` `egress firewall`</sub>
+
+Run any project or coding agent in a non-root container behind a default-deny egress firewall, with a receipt of what it reached and what was blocked.
+
+</td>
+<td width="33%" valign="top">
+
+**[deskpuck](https://github.com/Pyronewbic/deskpuck)**<br><sub>`Rust` `BLE` `macOS / Windows / Linux`</sub>
+
+A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user; downloads verify with `gh attestation verify`.
+
+</td>
+<td width="33%" valign="top">
+
+**[casecomp](https://github.com/Pyronewbic/casecomp)**<br><sub>`Node` `Cloud Run` `Sigstore`</sub>
+
+Pokemon TCG research API. apko base image, SBOM + Grype + CodeQL on every PR, cosign-signed images gated by Binary Authorization.
+
+</td>
+</tr>
+</table>
+
+
+#### Upstream: supply chain security
+
+<sub>FIPS and non-FIPS zero-CVE images across 20+ Wolfi packages on contract with Chainguard. Most of that work went into private repos; these PRs are public.</sub>
+
+| Project | Merged work |
+| --- | --- |
+| wolfi-dev/os | New packages: [node-feature-discovery](https://github.com/wolfi-dev/os/pull/16702), [neuvector-controller](https://github.com/wolfi-dev/os/pull/17841), [opa](https://github.com/wolfi-dev/os/pull/18358), [grafana-rollout-operator](https://github.com/wolfi-dev/os/pull/18726), [kube-metrics-adapter](https://github.com/wolfi-dev/os/pull/25097) |
+| wolfi-dev/os | gitlab-runner 17.x: [compat + transforms](https://github.com/wolfi-dev/os/pull/23323), [runner helper entrypoint](https://github.com/wolfi-dev/os/pull/25103) |
+| chainguard-images/images | Images: [node-feature-discovery](https://github.com/chainguard-images/images/pull/2502), [grafana-rollout-operator with tests](https://github.com/chainguard-images/images/pull/2648) |
+| endoflife.date | [node-feature-discovery](https://github.com/endoflife-date/endoflife.date/pull/4975) lifecycle page |
+
+<details>
+<summary>All merged upstream PRs (auto-updated)</summary>
+
+<!-- UPSTREAM:START -->
+- [ZeldaWWHDRecomp/ZeldaWWHDRecomp#918](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/pull/918) Decomp build (Linux): an in-game rebuild no longer overwrites the running game's libSDL3 (2026-12)
+- [wolfi-dev/os#25187](https://github.com/wolfi-dev/os/pull/25187) (task) Added Perl symlink (2024-07)
+- [wolfi-dev/os#25103](https://github.com/wolfi-dev/os/pull/25103) chore(gitlab-runner-17.2): Add entrypoint for runner helper (2024-07)
+- [wolfi-dev/os#25097](https://github.com/wolfi-dev/os/pull/25097) Package: Kube-metrics-adapter (2024-07)
+- [wolfi-dev/os#24285](https://github.com/wolfi-dev/os/pull/24285) Package: gitlab-runner-17.1 bumped epoch and added compat for gitlab-... (2024-07)
+- [wolfi-dev/os#23323](https://github.com/wolfi-dev/os/pull/23323) Package: gitlab-runner-17.1 bump epoch + compat + transforms (2024-07)
+- [chainguard-images/images#2648](https://github.com/chainguard-images/images/pull/2648) Grafana-rollout-operator: Image with tests (2024-05)
+- [wolfi-dev/os#18916](https://github.com/wolfi-dev/os/pull/18916) neuvector-controller-5.3: Added Scripts, Template and symlink (2024-05)
+- [wolfi-dev/os#18726](https://github.com/wolfi-dev/os/pull/18726) grafana-rollout-operator-0.14: new package (2024-05)
+- [wolfi-dev/os#18358](https://github.com/wolfi-dev/os/pull/18358) opa: new package (2024-05)
+- [wolfi-dev/os#17841](https://github.com/wolfi-dev/os/pull/17841) neuvector-controller-5.3: New package (2024-04)
+- [chainguard-images/images#2502](https://github.com/chainguard-images/images/pull/2502) Added Node feature discovery Public Image (2024-04)
+- [endoflife-date/endoflife.date#4975](https://github.com/endoflife-date/endoflife.date/pull/4975) New product Node-feature-discovery (2024-05)
+- [wolfi-dev/os#16702](https://github.com/wolfi-dev/os/pull/16702) node-feature-discovery-0.15: new package (2024-04)
+- [wolfi-dev/os#15805](https://github.com/wolfi-dev/os/pull/15805) Renamed Grafana Package Yaml to 14 (2024-03)
+- [chainguard-images/images#2393](https://github.com/chainguard-images/images/pull/2393) Added TESTING.md to nfs-subdir-ext-provisioner (2024-03)
+- [chainguard-dev/cve-bliss#12](https://github.com/chainguard-dev/cve-bliss/pull/12) Added comparisons to MD file (2024-03)
+<!-- UPSTREAM:END -->
+
+</details>
+
+#### Toolbox
+
+<table>
+<tr><td><b>Supply chain</b></td><td>Melange, apko, Wolfi, SBOM (Syft/CycloneDX), Cosign/Sigstore, SLSA, Binary Authorization</td></tr>
+<tr><td><b>Platform</b></td><td>Kubernetes, Helm, Istio, ArgoCD, Terraform, AWS/GCP/Azure</td></tr>
+<tr><td><b>Backend & mobile</b></td><td>TypeScript/Node.js, NestJS, PostgreSQL/PostGIS, Redis, React Native</td></tr>
+<tr><td><b>DevSecOps</b></td><td>Semgrep, ZAP, osv-scanner, Grype, DefectDojo, Vault</td></tr>
+<tr><td><b>AI & agents</b></td><td>MCP, LLM apps, evals, multi-agent review</td></tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### Earlier
+
+5+ years at Deloitte Digital, rising to DevSecOps lead for banking, government and healthcare clients. Standardized pipelines across monorepos (400% delivery efficiency improvement) and built the infrastructure behind Sanjeevani Pariyojana, a COVID-era healthcare platform on EKS at a 99.99% SLO.
+
+</td>
+<td width="50%" valign="top">
+
+#### Speaking
+
+- Guest speaker, 10th World DevOps Summit, Bengaluru
+- Guest speaker, 9th World DevOps Summit, Bengaluru
+
+<sub>When bored: k3s on a Nintendo Switch. Under the hood it's just an ARM box with a screen.</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pyronewbic/Pyronewbic/output/github-snake-dark.svg">
+  <img alt="snake eating the contribution graph" src="https://raw.githubusercontent.com/Pyronewbic/Pyronewbic/output/github-snake.svg">
+</picture>
+
+</div>

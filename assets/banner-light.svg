@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Kanishka Nambiar: platform, security, devops, backend and distributed systems. Builds (commit, build, sbom, sign, attest) and agent actions (agent, preview, two approvals) both pass an admission gate before reaching two regions linked by events and a default-deny egress sandbox. Unsigned work stops at the gate.">
+<style>
+.t{font:700 40px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}
+.s{font:400 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
+.lb{font:400 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
+.sm{font:400 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
+.g{font:700 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#cf222e}
+.ln{stroke:#c8d1da;stroke-width:2}
+.nd{fill:#ffffff;stroke:#59636e;stroke-width:2}
+.bx{fill:none;stroke:#59636e;stroke-width:1.5}
+.wall{fill:none;stroke:#59636e;stroke-width:1.5;stroke-dasharray:6 5}
+.pod{fill:none;stroke:#c8d1da;stroke-width:1.5}
+.dot{fill:#1f2328}
+.bad{fill:#cf222e}
+.key{fill:#1f2328}
+@media (prefers-reduced-motion: no-preference) {
+ .a{animation:a 10s ease-in-out infinite}
+ .b{animation:b 10s ease-in-out infinite}
+ .c{animation:c 10s ease-in-out infinite}
+ .k1{animation:k1 10s step-end infinite}
+ .k2{animation:k2 10s step-end infinite}
+ @keyframes a{0%{transform:translateX(0);opacity:0}5%{opacity:1}55%{transform:translateX(690px)}75%{transform:translateX(800px);opacity:1}85%,100%{transform:translateX(800px);opacity:0}}
+ @keyframes b{0%,40%{transform:translateX(0);opacity:0;fill:#59636e}45%{opacity:1}78%{transform:translateX(678px);fill:#59636e}82%{fill:#cf222e;opacity:1}95%,100%{transform:translateX(678px);fill:#cf222e;opacity:0}}
+ @keyframes c{0%{transform:translateX(0);opacity:0}5%{opacity:1}30%,60%{transform:translateX(390px)}80%{transform:translateX(800px);opacity:1}90%,100%{transform:translateX(800px);opacity:0}}
+ @keyframes k1{0%{opacity:.25}40%{opacity:1}85%{opacity:.25}}
+ @keyframes k2{0%{opacity:.25}50%{opacity:1}85%{opacity:.25}}
+}
+</style>
+<rect x="1" y="1" width="1198" height="418" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<text x="48" y="74" class="t">Kanishka Nambiar</text>
+<text x="50" y="106" class="s">platform / security / devops / backend / distributed systems</text>
+<line x1="70" y1="210" x2="810" y2="210" class="ln"/><circle cx="70" cy="210" r="9" class="nd"/><text x="70" y="244" class="lb" text-anchor="middle">commit</text><circle cx="200" cy="210" r="9" class="nd"/><text x="200" y="244" class="lb" text-anchor="middle">build</text><circle cx="330" cy="210" r="9" class="nd"/><text x="330" y="244" class="lb" text-anchor="middle">sbom</text><circle cx="460" cy="210" r="9" class="nd"/><text x="460" y="244" class="lb" text-anchor="middle">sign</text><circle cx="590" cy="210" r="9" class="nd"/><text x="590" y="244" class="lb" text-anchor="middle">attest</text>
+<line x1="70" y1="330" x2="810" y2="330" class="ln"/><circle cx="70" cy="330" r="9" class="nd"/><text x="70" y="364" class="lb" text-anchor="middle">agent</text><circle cx="330" cy="330" r="9" class="nd"/><text x="330" y="364" class="lb" text-anchor="middle">preview</text>
+<circle cx="460" cy="330" r="9" class="nd"/><text x="460" y="364" class="lb" text-anchor="middle">2 approvals</text>
+<rect class="key k1" x="446" y="296" width="10" height="14" rx="2"/><rect class="key k2" x="464" y="296" width="10" height="14" rx="2"/>
+<rect x="760" y="160" width="8" height="215" rx="2" fill="#cf222e"/>
+<text x="764" y="148" class="g" text-anchor="middle">admit</text>
+<rect x="810" y="165" width="160" height="95" rx="8" class="bx"/><text x="826" y="188" class="sm">region a</text>
+<rect x="1000" y="165" width="160" height="95" rx="8" class="bx"/><text x="1016" y="188" class="sm">region b</text>
+<rect x="826" y="206" width="30" height="30" rx="4" class="pod"/><rect x="868" y="206" width="30" height="30" rx="4" class="pod"/><rect x="910" y="206" width="30" height="30" rx="4" class="pod"/><rect x="1016" y="206" width="30" height="30" rx="4" class="pod"/><rect x="1058" y="206" width="30" height="30" rx="4" class="pod"/><rect x="1100" y="206" width="30" height="30" rx="4" class="pod"/>
+<line x1="970" y1="221" x2="1000" y2="221" class="wall"/><text x="985" y="285" class="sm" text-anchor="middle">events</text>
+<rect x="810" y="295" width="350" height="80" rx="8" class="wall"/><text x="826" y="320" class="sm">sandbox: default-deny egress</text>
+<circle class="dot a" cx="70" cy="210" r="7" transform="translate(800 0)"/>
+<circle class="bad b" cx="70" cy="210" r="7" transform="translate(678 0)"/>
+<circle class="dot c" cx="70" cy="330" r="7" transform="translate(390 0)"/>
+</svg>
