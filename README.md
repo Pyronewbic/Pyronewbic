@@ -27,6 +27,7 @@
 - **AppSec from zero:** audit against OWASP's web, LLM and agentic Top 10s; Semgrep, osv-scanner, Grype and ZAP in CI into DefectDojo with fix SLAs; a burn-down that cleared every open dependency advisory and critical/high image CVE.
 - **AI ops harness:** an MCP server (34 tools) that diagnoses from read-only sources and writes only through real service methods, behind a blast-radius preview, two-person approval and fail-closed audit. Plus 8 multi-agent review workflows, every finding adversarially verified.
 - **In-app LLM assistant:** its tools call the app's own API, so it can do less than a user can, never more.
+- **Backend:** NestJS/TypeScript with layered authorization (OIDC at the gateway, RBAC across 4 role tiers, per-tenant checks), chat encrypted at rest with key rotation, and video behind short-lived signed CDN URLs (11x faster median start on 3G).
 
 #### Building
 
@@ -61,7 +62,7 @@ Pokemon TCG research API. apko base image, SBOM + Grype + CodeQL on every PR, co
 
 #### Upstream: supply chain security
 
-<sub>FIPS and non-FIPS zero-CVE images across 20+ Wolfi packages on contract with Chainguard. Most of that work went into private repos; these PRs are public.</sub>
+<sub>Public PRs from my Chainguard contract; most of that work went into private repos.</sub>
 
 | Project | Merged work |
 | --- | --- |
@@ -111,7 +112,9 @@ Pokemon TCG research API. apko base image, SBOM + Grype + CodeQL on every PR, co
 
 #### Earlier
 
-5+ years at Deloitte Digital, rising to DevSecOps lead for banking, government and healthcare clients. Standardized pipelines across monorepos (400% delivery efficiency improvement) and built the infrastructure behind Sanjeevani Pariyojana, a COVID-era healthcare platform on EKS at a 99.99% SLO.
+**Chainguard** (contract): FIPS and non-FIPS zero-CVE images across 20+ Wolfi packages.
+
+**Deloitte Digital**: 5+ years, rising to DevSecOps lead for banking, government and healthcare clients. Standardized pipelines across monorepos (400% delivery efficiency improvement) and built the infrastructure behind Sanjeevani Pariyojana, a COVID-era healthcare platform on EKS at a 99.99% SLO.
 
 </td>
 <td width="50%" valign="top">

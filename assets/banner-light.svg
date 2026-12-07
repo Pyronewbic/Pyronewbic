@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Kanishka Nambiar: platform, security, devops, backend and distributed systems. Builds (commit, build, sbom, sign, attest) and agent actions (agent, preview, two approvals) both pass an admission gate before reaching two regions linked by events and a default-deny egress sandbox. Unsigned work stops at the gate.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Kanishka Nambiar: platform, security, AI agents and backend. Builds (commit, build, sbom, sign, attest) and agent actions (agent, preview, two approvals) both pass an admission gate before reaching two regions linked by events and a default-deny egress sandbox. Unsigned work stops at the gate.">
 <style>
 .t{font:700 40px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}
 .s{font:400 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
@@ -28,7 +28,7 @@
 </style>
 <rect x="1" y="1" width="1198" height="418" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
 <text x="48" y="74" class="t">Kanishka Nambiar</text>
-<text x="50" y="106" class="s">platform / security / devops / backend / distributed systems</text>
+<text x="50" y="106" class="s">platform / security / ai agents / backend</text>
 <line x1="70" y1="210" x2="810" y2="210" class="ln"/><circle cx="70" cy="210" r="9" class="nd"/><text x="70" y="244" class="lb" text-anchor="middle">commit</text><circle cx="200" cy="210" r="9" class="nd"/><text x="200" y="244" class="lb" text-anchor="middle">build</text><circle cx="330" cy="210" r="9" class="nd"/><text x="330" y="244" class="lb" text-anchor="middle">sbom</text><circle cx="460" cy="210" r="9" class="nd"/><text x="460" y="244" class="lb" text-anchor="middle">sign</text><circle cx="590" cy="210" r="9" class="nd"/><text x="590" y="244" class="lb" text-anchor="middle">attest</text>
 <line x1="70" y1="330" x2="810" y2="330" class="ln"/><circle cx="70" cy="330" r="9" class="nd"/><text x="70" y="364" class="lb" text-anchor="middle">agent</text><circle cx="330" cy="330" r="9" class="nd"/><text x="330" y="364" class="lb" text-anchor="middle">preview</text>
 <circle cx="460" cy="330" r="9" class="nd"/><text x="460" y="364" class="lb" text-anchor="middle">2 approvals</text>
