@@ -29,8 +29,6 @@
 
 #### Building
 
-<sub>Lately: how to let AI agents touch real systems without it ending in disaster.</sub>
-
 <table>
 <tr><td>
 
