@@ -51,42 +51,9 @@ A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. R
   <img src="assets/stats-light.svg" width="100%" alt="Profile numbers: contributions in the last 12 months, merged pull requests, merged upstream PRs, and commits by hour (IST)">
 </picture>
 
-#### Upstream
+#### Open source
 
-<sub>Highlights from my Chainguard contract (most of that work went into private repos). The full list below updates itself.</sub>
-
-| Project | Merged work |
-| --- | --- |
-| wolfi-dev/os | New packages: [node-feature-discovery](https://github.com/wolfi-dev/os/pull/16702), [neuvector-controller](https://github.com/wolfi-dev/os/pull/17841), [opa](https://github.com/wolfi-dev/os/pull/18358), [grafana-rollout-operator](https://github.com/wolfi-dev/os/pull/18726), [kube-metrics-adapter](https://github.com/wolfi-dev/os/pull/25097) |
-| wolfi-dev/os | gitlab-runner 17.x: [compat + transforms](https://github.com/wolfi-dev/os/pull/23323), [runner helper entrypoint](https://github.com/wolfi-dev/os/pull/25103) |
-| chainguard-images/images | Images: [node-feature-discovery](https://github.com/chainguard-images/images/pull/2502), [grafana-rollout-operator with tests](https://github.com/chainguard-images/images/pull/2648) |
-| endoflife.date | [node-feature-discovery](https://github.com/endoflife-date/endoflife.date/pull/4975) lifecycle page |
-
-<details>
-<summary>All merged upstream PRs (auto-updated)</summary>
-
-<!-- UPSTREAM:START -->
-- [adriadam10/mkw-recomp#1200](https://github.com/adriadam10/mkw-recomp/pull/1200) fix: leave a dump's dot-files (macOS ._ files) out of the setup and the RomFS index (#1199) (2026-12)
-- [ZeldaWWHDRecomp/ZeldaWWHDRecomp#918](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/pull/918) Decomp build (Linux): an in-game rebuild no longer overwrites the running game's libSDL3 (2026-12)
-- [wolfi-dev/os#25187](https://github.com/wolfi-dev/os/pull/25187) (task) Added Perl symlink (2024-07)
-- [wolfi-dev/os#25103](https://github.com/wolfi-dev/os/pull/25103) chore(gitlab-runner-17.2): Add entrypoint for runner helper (2024-07)
-- [wolfi-dev/os#25097](https://github.com/wolfi-dev/os/pull/25097) Package: Kube-metrics-adapter (2024-07)
-- [wolfi-dev/os#24285](https://github.com/wolfi-dev/os/pull/24285) Package: gitlab-runner-17.1 bumped epoch and added compat for gitlab-... (2024-07)
-- [wolfi-dev/os#23323](https://github.com/wolfi-dev/os/pull/23323) Package: gitlab-runner-17.1 bump epoch + compat + transforms (2024-07)
-- [chainguard-images/images#2648](https://github.com/chainguard-images/images/pull/2648) Grafana-rollout-operator: Image with tests (2024-05)
-- [wolfi-dev/os#18916](https://github.com/wolfi-dev/os/pull/18916) neuvector-controller-5.3: Added Scripts, Template and symlink (2024-05)
-- [wolfi-dev/os#18726](https://github.com/wolfi-dev/os/pull/18726) grafana-rollout-operator-0.14: new package (2024-05)
-- [wolfi-dev/os#18358](https://github.com/wolfi-dev/os/pull/18358) opa: new package (2024-05)
-- [wolfi-dev/os#17841](https://github.com/wolfi-dev/os/pull/17841) neuvector-controller-5.3: New package (2024-04)
-- [chainguard-images/images#2502](https://github.com/chainguard-images/images/pull/2502) Added Node feature discovery Public Image (2024-04)
-- [endoflife-date/endoflife.date#4975](https://github.com/endoflife-date/endoflife.date/pull/4975) New product Node-feature-discovery (2024-05)
-- [wolfi-dev/os#16702](https://github.com/wolfi-dev/os/pull/16702) node-feature-discovery-0.15: new package (2024-04)
-- [wolfi-dev/os#15805](https://github.com/wolfi-dev/os/pull/15805) Renamed Grafana Package Yaml to 14 (2024-03)
-- [chainguard-images/images#2393](https://github.com/chainguard-images/images/pull/2393) Added TESTING.md to nfs-subdir-ext-provisioner (2024-03)
-- [chainguard-dev/cve-bliss#12](https://github.com/chainguard-dev/cve-bliss/pull/12) Added comparisons to MD file (2024-03)
-<!-- UPSTREAM:END -->
-
-</details>
+Packaged node-feature-discovery, NeuVector, OPA, grafana-rollout-operator and kube-metrics-adapter for Wolfi, and worked on its gitlab-runner packages, on contract with Chainguard (most of that work is in private repos). Lately I've been sending fixes to the Zelda Wind Waker HD and Mario Kart World recompilation projects. [All merged PRs](https://github.com/search?q=author%3APyronewbic+is%3Apr+is%3Amerged+-user%3APyronewbic&type=pullrequests)
 
 <details>
 <summary>Toolbox</summary>

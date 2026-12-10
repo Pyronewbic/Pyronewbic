@@ -16,19 +16,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: rewrite README block
-        run: bash .github/scripts/upstream-prs.sh "${{ github.repository_owner }}"
-        env:
-          GH_TOKEN: ${{ github.token }}
-
       - name: render stats card
         run: python3 .github/scripts/profile-card.py "${{ github.repository_owner }}" assets
         env:
           GH_TOKEN: ${{ github.token }}
 
-      # Runs even if the card step failed, so a rate-limited card never blocks the PR list.
       - name: commit if changed
-        if: ${{ !cancelled() }}
         run: |
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
