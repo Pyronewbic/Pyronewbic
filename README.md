@@ -75,6 +75,7 @@ Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an
 <summary>All merged upstream PRs (auto-updated)</summary>
 
 <!-- UPSTREAM:START -->
+- [adriadam10/mkw-recomp#1200](https://github.com/adriadam10/mkw-recomp/pull/1200) fix: leave a dump's dot-files (macOS ._ files) out of the setup and the RomFS index (#1199) (2026-12)
 - [ZeldaWWHDRecomp/ZeldaWWHDRecomp#918](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/pull/918) Decomp build (Linux): an in-game rebuild no longer overwrites the running game's libSDL3 (2026-12)
 - [wolfi-dev/os#25187](https://github.com/wolfi-dev/os/pull/25187) (task) Added Perl symlink (2024-07)
 - [wolfi-dev/os#25103](https://github.com/wolfi-dev/os/pull/25103) chore(gitlab-runner-17.2): Add entrypoint for runner helper (2024-07)
