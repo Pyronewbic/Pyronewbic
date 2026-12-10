@@ -45,6 +45,24 @@ class ProfileCard(unittest.TestCase):
         self.assertEqual(red[0].get("x"), str(32 + 18 * 17))
         self.assertTrue(all(float(r.get("x")) + float(r.get("width")) <= 480 for r in rects))
 
+    def test_every_search_is_limited_to_public_repos(self):
+        calls = []
+
+        def fake_gh(*args):
+            calls.append(args)
+            if "graphql" in args:
+                return {"data": {"user": {"contributionsCollection": {"contributionCalendar": {"totalContributions": 1}}}}}
+            if "search/commits" in args:
+                return {"items": [{"commit": {"author": {"date": "2026-12-07T12:30:00Z"}}}]}
+            return {"total_count": 1, "items": [{"repository_url": "r"}]}
+
+        with mock.patch.object(pc, "gh", fake_gh), mock.patch.object(pc.time, "sleep"):
+            pc.fetch("u")
+        queries = [a for c in calls for a in c if a.startswith("q=")]
+        self.assertEqual(len(queries), 3)
+        for q in queries:
+            self.assertIn("is:public", q.split())
+
     def test_missing_stat_or_no_commits_is_an_error_not_zero(self):
         with self.assertRaises(ValueError):
             pc.render(dict(STATS, merged_prs=None), [1] * 24, pc.THEMES["dark"], "IST")

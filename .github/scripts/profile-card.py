@@ -14,6 +14,7 @@ THEMES = {
 }
 SANS = '-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif'
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+# The card is public: every search pins is:public, because a user token would also match private repos.
 MAX_PAGES = 5  # search/commits trips GitHub's secondary rate limit if paged fast
 
 
@@ -28,10 +29,10 @@ def search_count(q):
 def fetch(user):
     cal = gh("api", "graphql", "-f", "query=query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions}}}}",
              "-f", f"u={user}")["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
-    upstream = gh("api", "-X", "GET", "search/issues", "-f", f"q=author:{user} type:pr is:merged -user:{user}", "-f", "per_page=100")
+    upstream = gh("api", "-X", "GET", "search/issues", "-f", f"q=author:{user} type:pr is:merged is:public -user:{user}", "-f", "per_page=100")
     dates = []
     for page in range(1, MAX_PAGES + 1):
-        items = gh("api", "-X", "GET", "search/commits", "-f", f"q=author:{user}", "-f", "sort=author-date", "-f", "order=desc",
+        items = gh("api", "-X", "GET", "search/commits", "-f", f"q=author:{user} is:public", "-f", "sort=author-date", "-f", "order=desc",
                    "-f", "per_page=100", "-f", f"page={page}")["items"]
         dates += [i["commit"]["author"]["date"] for i in items]
         if len(items) < 100:
@@ -39,7 +40,7 @@ def fetch(user):
         time.sleep(3)
     return dict(
         contributions=int(cal),
-        merged_prs=search_count(f"author:{user} type:pr is:merged"),
+        merged_prs=search_count(f"author:{user} type:pr is:merged is:public"),
         upstream_prs=int(upstream["total_count"]),
         upstream_repos=len({i["repository_url"] for i in upstream["items"]}),
     ), dates
