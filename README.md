@@ -75,6 +75,6 @@ Packaged node-feature-discovery, NeuVector, OPA, grafana-rollout-operator and ku
 #### Speaking
 
 - "0 CVE Images and Supply Chain Security with Chainguard", 10th World DevOps Summit, Bengaluru
-- "DevSecOps: How to Implement Secure Practices in CI/CD Pipelines, as well as Cluster Monitoring Tools", 9th World DevOps Summit, Bengaluru
+- "DevSecOps: How to Implement Secure Practices in CI/CD Pipelines, as well as Cluster Monitoring Tools", 7th World DevOps Summit, Bengaluru
 
 <sub>When bored: k3s on a Nintendo Switch. Under the hood it's just an ARM box with a screen.</sub>
