@@ -45,8 +45,6 @@ A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. R
 </table>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/stats-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <img src="assets/stats-light.svg" width="100%" alt="Profile numbers: contributions in the last 12 months, merged pull requests, merged upstream PRs, and commits by hour (IST)">
 </picture>

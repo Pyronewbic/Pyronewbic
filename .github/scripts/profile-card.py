@@ -54,20 +54,18 @@ def hours_histogram(dates, offset):
     return hist
 
 
-# wide: numbers left, chart right. narrow: numbers above chart, so phones keep readable text.
-LAYOUTS = {
-    "wide": dict(W=1200, H=240, nx=48, ndx=190, ny=122, ly=(152, 172), nf=40, mf=15, hy=58, x0=700, cy=58, bw=18, base=170, bh=100),
-    "narrow": dict(W=480, H=380, nx=32, ndx=150, ny=110, ly=(136, 154), nf=34, mf=14, hy=50, x0=32, cy=212, bw=17, base=318, bh=80),
-}
+# Numbers left, chart right. A separate narrow card can't be served: GitHub's theme script rewrites any
+# <source> whose media mentions prefers-color-scheme and drops width conditions, so desktop got the phone card.
+LAYOUT = dict(W=1200, H=240, nx=48, ndx=190, ny=122, ly=(152, 172), nf=40, mf=15, hy=58, x0=700, cy=58, bw=18, base=170, bh=100)
 
 
-def render(stats, hist, c, tz_label, layout="wide"):
+def render(stats, hist, c, tz_label):
     for k in ("contributions", "merged_prs", "upstream_prs", "upstream_repos"):
         if not isinstance(stats.get(k), int) or stats[k] < 0:
             raise ValueError(f"missing or invalid stat: {k}")
     if sum(hist) == 0:
         raise ValueError("no commit timestamps")
-    L = LAYOUTS[layout]
+    L = LAYOUT
     cols = [
         (f'{stats["contributions"]:,}', "contributions,", "last 12 months"),
         (f'{stats["merged_prs"]:,}', "pull requests", "merged"),
@@ -110,9 +108,7 @@ def main():
     out = sys.argv[2] if len(sys.argv) > 2 else "assets"
     stats, dates = fetch(user)
     hist = hours_histogram(dates, timedelta(hours=5, minutes=30))  # IST has no DST
-    svgs = {  # render all before writing any
-        f"stats-{n}{'' if lay == 'wide' else '-narrow'}.svg": render(stats, hist, c, "IST", lay)
-        for n, c in THEMES.items() for lay in LAYOUTS}
+    svgs = {f"stats-{n}.svg": render(stats, hist, c, "IST") for n, c in THEMES.items()}  # render all before writing any
     for name, s in svgs.items():
         write_atomic(os.path.join(out, name), s)
     print(json.dumps(dict(stats, commits_sampled=len(dates), peak_hour=hist.index(max(hist)))))

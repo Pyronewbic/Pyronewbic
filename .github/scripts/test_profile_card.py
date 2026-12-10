@@ -35,16 +35,6 @@ class ProfileCard(unittest.TestCase):
         self.assertEqual(len(red), 1)
         self.assertEqual(red[0].get("x"), str(700 + 18 * 18))
 
-    def test_narrow_layout_fits_its_viewbox(self):
-        hist = [1] * 24
-        hist[18] = 9
-        root = ET.fromstring(pc.render(STATS, hist, pc.THEMES["dark"], "IST", "narrow"))
-        self.assertEqual(root.get("viewBox"), "0 0 480 380")
-        rects = list(root.iter("{http://www.w3.org/2000/svg}rect"))
-        red = [r for r in rects if r.get("fill") == pc.THEMES["dark"]["red"]]
-        self.assertEqual(red[0].get("x"), str(32 + 18 * 17))
-        self.assertTrue(all(float(r.get("x")) + float(r.get("width")) <= 480 for r in rects))
-
     def test_every_search_is_limited_to_public_repos(self):
         calls = []
 
@@ -89,7 +79,7 @@ class ProfileCard(unittest.TestCase):
                 mock.patch.object(pc, "fetch", return_value=(STATS, ["2026-12-07T12:30:00Z"])), \
                 mock.patch.object(sys, "argv", ["x", "u", d]):
             pc.main()
-            self.assertEqual(sorted(os.listdir(d)), ["stats-dark-narrow.svg", "stats-dark.svg", "stats-light-narrow.svg", "stats-light.svg"])
+            self.assertEqual(sorted(os.listdir(d)), ["stats-dark.svg", "stats-light.svg"])
             for f in os.listdir(d):
                 ET.parse(os.path.join(d, f))
 
