@@ -31,32 +31,14 @@
 
 <sub>Lately: how to let AI agents touch real systems without it ending in disaster.</sub>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**[Sluice](https://github.com/Pyronewbic/Sluice)**<br><sub>`Shell` `containers` `egress firewall`</sub>
-
+**[Sluice](https://github.com/Pyronewbic/Sluice)** <sub>`Shell` `containers` `egress firewall`</sub><br>
 Run any project or coding agent in a non-root container behind a default-deny egress firewall, with a receipt of what it reached and what was blocked.
 
-</td>
-<td width="33%" valign="top">
-
-**[deskpuck](https://github.com/Pyronewbic/deskpuck)**<br><sub>`Rust` `Swift` `BLE` `macOS / Windows / Linux`</sub>
-
+**[deskpuck](https://github.com/Pyronewbic/deskpuck)** <sub>`Rust` `Swift` `BLE` `macOS / Windows / Linux`</sub><br>
 A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. Releases carry build attestations, minisign-signed checksums and signed tags, and the self-updater checks the embedded key's signature before installing.
 
-</td>
-<td width="33%" valign="top">
-
-**[casecomp](https://github.com/Pyronewbic/casecomp)**<br><sub>`Node` `Cloud Run` `Sigstore`</sub>
-
+**[casecomp](https://github.com/Pyronewbic/casecomp)** <sub>`Node` `Cloud Run` `Sigstore`</sub><br>
 Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an SBOM, Grype and CodeQL, and the cosign-signed images have to clear Binary Authorization.
-
-</td>
-</tr>
-</table>
-
 
 #### Upstream
 
@@ -108,18 +90,11 @@ Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an
 
 </details>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 #### Earlier
 
 **Freelance, 2023-25** (Chainguard, Swym): zero-CVE FIPS and non-FIPS images across 20+ Wolfi packages; Clojure images rebuilt on Wolfi and apps moved from spot VMs to Kubernetes with ArgoCD (50% lower operating cost); serverless CI/CD on ECS Fargate (60% lower infrastructure cost).
 
 **Deloitte Digital, 2018-23**: DevSecOps lead for banking, government and healthcare clients. Golden repos and CI/CD templates cut pipeline onboarding from days to hours, and I built the EKS infrastructure for Sanjeevani Pariyojana, a COVID-era healthcare platform, at a 99.99% SLO.
-
-</td>
-<td width="50%" valign="top">
 
 #### Speaking
 
@@ -127,7 +102,3 @@ Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an
 - "DevSecOps: How to Implement Secure Practices in CI/CD Pipelines, as well as Cluster Monitoring Tools", 9th World DevOps Summit, Bengaluru
 
 <sub>When bored: k3s on a Nintendo Switch. Under the hood it's just an ARM box with a screen.</sub>
-
-</td>
-</tr>
-</table>
