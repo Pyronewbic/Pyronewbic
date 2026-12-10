@@ -11,8 +11,6 @@
 
 <i>"If a control can't block a deploy or fail a pipeline, it isn't a control yet."</i>
 
-<a href="https://x.com/Kantalkstech">X / Twitter</a> | <a href="https://www.linkedin.com/in/kanishka-nambiar/">LinkedIn</a>
-
 <sub>Open to Lead and Staff roles in platform, AppSec or supply chain security (remote, or hybrid for the right team)</sub>
 
 </div>
@@ -23,11 +21,11 @@
 
 <sub>Platform, backend and security lead on a client's early-stage product, on contract.</sub>
 
-- **Supply chain:** GCP in Terraform on zero-CVE Wolfi images. Images are KMS-signed and SLSA-attested, Binary Authorization blocks anything unsigned at admission, and deploys go by digest.
-- **AppSec:** there was no program, so I built one: an audit against OWASP's web, LLM and agentic Top 10s, then Semgrep, osv-scanner, Grype and ZAP in CI feeding DefectDojo with fix SLAs. Cleared every open dependency advisory (a few under documented, time-limited exceptions) and every critical/high image CVE.
-- An MCP ops server (34 tools) that agents use to triage incidents. It reads only from read-only sources and can only write through the app's real service methods. Every write shows a blast-radius preview and needs a second person's approval, and if it can't be logged, it doesn't run. The team's review and release process runs as 8 multi-agent workflows, including an OWASP-mapped security review.
-- **In-app LLM assistant:** its tools call the app's own API, so it can never do more than the user it's acting for. Answers without tool evidence become "don't know", and quality is gated by a 100-case eval set plus shadow scoring of live replies.
-- On the backend: NestJS/TypeScript with layered authorization (OIDC at the gateway, RBAC across 4 role tiers, per-tenant checks), chat encrypted at rest with key rotation, and video behind short-lived signed CDN URLs (11x faster median start on 3G).
+- GCP in Terraform on zero-CVE Wolfi images, KMS-signed, SLSA-attested and deployed by digest. Binary Authorization rejects anything unsigned at admission.
+- There was no AppSec program, so I built one: an audit against OWASP's web, LLM and agentic Top 10s, then Semgrep, osv-scanner, Grype and ZAP in CI feeding DefectDojo with fix SLAs. Every open dependency advisory (a few under documented, time-limited exceptions) and every critical/high image CVE is cleared.
+- An MCP ops server (34 tools) that agents use to triage incidents from logs, Sentry, a read-only DB role and deploy history. Writes go through the app's own service methods with a blast-radius preview and a second person's approval, and if it can't be logged, it doesn't run. Review and release run as 8 multi-agent workflows, including an OWASP-mapped security review.
+- An in-app LLM assistant whose tools call the app's own API, so it can never do more than the user it's acting for. Answers without tool evidence become "don't know", and a 100-case eval set plus shadow scoring of live replies gates quality.
+- Backend in NestJS/TypeScript: OIDC at the gateway, RBAC across 4 role tiers plus per-tenant checks, chat encrypted at rest with key rotation, and video behind short-lived signed CDN URLs (11x faster median start on 3G).
 
 #### Building
 
@@ -46,7 +44,7 @@ Run any project or coding agent in a non-root container behind a default-deny eg
 
 **[deskpuck](https://github.com/Pyronewbic/deskpuck)**<br><sub>`Rust` `Swift` `BLE` `macOS / Windows / Linux`</sub>
 
-A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. Releases carry build attestations, minisign-signed checksums and signed tags, and the self-updater installs nothing without the embedded key's signature.
+A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. Releases carry build attestations, minisign-signed checksums and signed tags, and the self-updater checks the embedded key's signature before installing.
 
 </td>
 <td width="33%" valign="top">
@@ -60,9 +58,9 @@ Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an
 </table>
 
 
-#### Upstream: supply chain security
+#### Upstream
 
-<sub>Public PRs from my Chainguard contract; most of that work went into private repos.</sub>
+<sub>Highlights from my Chainguard contract (most of that work went into private repos). The full list below updates itself.</sub>
 
 | Project | Merged work |
 | --- | --- |
@@ -97,7 +95,8 @@ Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an
 
 </details>
 
-#### Toolbox
+<details>
+<summary>Toolbox</summary>
 
 <table>
 <tr><td><b>Supply chain</b></td><td>Melange, apko, Wolfi, SBOM (Syft/CycloneDX), Cosign/Sigstore, SLSA, Binary Authorization</td></tr>
@@ -107,15 +106,17 @@ Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an
 <tr><td><b>AI & agents</b></td><td>MCP, LLM apps, evals, multi-agent review</td></tr>
 </table>
 
+</details>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
 #### Earlier
 
-**Freelance, 2023-25**: zero-CVE FIPS and non-FIPS images across 20+ Wolfi packages for Chainguard. For Swym, rebuilt Clojure images on Wolfi and moved apps from spot VMs to Kubernetes with ArgoCD (50% lower operating cost). Also a serverless CI/CD on ECS Fargate that cut infrastructure cost by 60%.
+**Freelance, 2023-25** (Chainguard, Swym): zero-CVE FIPS and non-FIPS images across 20+ Wolfi packages; Clojure images rebuilt on Wolfi and apps moved from spot VMs to Kubernetes with ArgoCD (50% lower operating cost); serverless CI/CD on ECS Fargate (60% lower infrastructure cost).
 
-**Deloitte Digital, 2018-23**: rose to DevSecOps lead for banking, government and healthcare clients. Cut new-project pipeline onboarding from days to hours with golden repos and standard CI/CD templates, and built the infrastructure behind Sanjeevani Pariyojana, a COVID-era healthcare platform on EKS at a 99.99% SLO.
+**Deloitte Digital, 2018-23**: DevSecOps lead for banking, government and healthcare clients. Golden repos and CI/CD templates cut pipeline onboarding from days to hours, and I built the EKS infrastructure for Sanjeevani Pariyojana, a COVID-era healthcare platform, at a 99.99% SLO.
 
 </td>
 <td width="50%" valign="top">
