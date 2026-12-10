@@ -130,14 +130,3 @@ Pokemon TCG research API on Cloud Run, from an apko base image. Every PR gets an
 </td>
 </tr>
 </table>
-
----
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pyronewbic/Pyronewbic/output/github-snake-dark.svg">
-  <img alt="snake eating the contribution graph" src="https://raw.githubusercontent.com/Pyronewbic/Pyronewbic/output/github-snake.svg">
-</picture>
-
-</div>
