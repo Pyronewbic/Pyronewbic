@@ -1,80 +1,50 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Kanishka Nambiar banner: a build pipeline and an agent lane meeting an admission gate">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="Kanishka Nambiar, Lead platform and security engineer: supply chain, AppSec, and AI agents behind human gates. kan.casa">
 </picture>
 
-<br>
+**Hey, I'm Kan.** Lead Platform & Security Engineer, 9 years in DevSecOps and supply chain security. Taking contract work, and open to Lead and Staff roles: platform, AppSec, supply chain security. Remote, from Chennai.
 
-<div align="center">
+> If a control can't block a deploy or fail a pipeline, it's the equivalent of a suggestion in an AGENTS.md with no hooks behind it. Or, well, not a control yet.
 
-<b>Hey, I'm Kan.</b> 9 years in DevSecOps and supply chain security
+Everything below lives in more detail on **[kan.casa](https://kan.casa/)**: [CV](https://kan.casa/cv/), [work with me](https://kan.casa/work-with-me/).
 
-<i>"If a control can't block a deploy or fail a pipeline, it isn't a control yet."</i>
+#### Writing
 
-<sub>Open to Lead and Staff roles in platform, AppSec or supply chain security (remote, or hybrid for the right team)</sub>
-
-</div>
-
----
+- [Evidence before merge: sandboxed coding agents behind human gates](https://kan.casa/writing/agents-behind-human-gates/)
+- [The gaming handheld in my k3s cluster, and why I want 64GB in it](https://kan.casa/writing/rog-ally-x-k3s-node/)
+- [A Tahoe beta update corrupted my Mac, and Recovery would only reinstall the Golden Gate beta I'd deleted](https://kan.casa/writing/dfu-restore-macbook-pro-from-linux/)
+- [Measuring video start on 3G: medians, p90s and a bimodal surprise](https://kan.casa/writing/measuring-video-start-on-3g/)
 
 #### Now: Vikird
 
-<sub>Platform, backend and security lead on a client's early-stage product, on contract.</sub>
+Platform, backend and security lead on a client's early-stage product, on contract. Four case studies, anonymized:
 
-- GCP in Terraform on zero-CVE Wolfi images, KMS-signed, SLSA-attested and deployed by digest. Binary Authorization rejects anything unsigned at admission.
-- There was no AppSec program, so I built one: an audit against OWASP's web, LLM and agentic Top 10s, then Semgrep, osv-scanner, Grype and ZAP in CI feeding DefectDojo with fix SLAs. Every open dependency advisory (a few under documented, time-limited exceptions) and every critical/high image CVE is cleared.
-- An MCP ops server (34 tools) that agents use to triage incidents from logs, Sentry, a read-only DB role and deploy history. Writes go through the app's own service methods with a blast-radius preview and a second person's approval, and if it can't be logged, it doesn't run. Review and release run as 8 multi-agent workflows, including an OWASP-mapped security review.
-- An in-app LLM assistant whose tools call the app's own API, so it can never do more than the user it's acting for. Answers without tool evidence become "don't know", and a 100-case eval set plus shadow scoring of live replies gates quality.
-- Backend in NestJS/TypeScript: OIDC at the gateway, RBAC across 4 role tiers plus per-tenant checks, chat encrypted at rest with key rotation, and video behind short-lived signed CDN URLs (11x faster median start on 3G).
+- [A supply chain that refuses unsigned images](https://kan.casa/work/signed-supply-chain/)
+- [AI agents that propose, and people who approve](https://kan.casa/work/agents-behind-gates/)
+- [A CDN that caches private media without deciding who sees it](https://kan.casa/work/private-media-edge/)
+- [Video that plays through on 3G](https://kan.casa/work/video-on-3g/)
 
 #### Building
 
-<table>
-<tr><td>
+- **[Sluice](https://github.com/Pyronewbic/Sluice)**: run any project or coding agent in a non-root container behind a default-deny egress firewall, with a receipt of what it reached and what was blocked.
+- **[deskpuck](https://github.com/Pyronewbic/deskpuck)**: a Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. Windows and Linux downloads carry build attestations, checksums are minisign-signed, tags are signed, and the self-updater checks the embedded key's signature before installing.
 
-**[Sluice](https://github.com/Pyronewbic/Sluice)** <sub>`Shell` `containers` `egress firewall`</sub><br>
-Run any project or coding agent in a non-root container behind a default-deny egress firewall, with a receipt of what it reached and what was blocked.
-
-</td></tr>
-<tr><td>
-
-**[deskpuck](https://github.com/Pyronewbic/deskpuck)** <sub>`Rust` `Swift` `BLE` `macOS / Windows / Linux`</sub><br>
-A Switch 2 Joy-Con (R) as a mouse and keyboard. No drivers, runs as your user. Releases carry build attestations, minisign-signed checksums and signed tags, and the self-updater checks the embedded key's signature before installing.
-
-</td></tr>
-</table>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="Profile numbers: contributions in the last 12 months, merged pull requests, merged upstream PRs, and commits by hour (IST)">
-</picture>
+More on the [projects page](https://kan.casa/projects/).
 
 #### Open source
 
 Packaged node-feature-discovery, NeuVector, OPA, grafana-rollout-operator and kube-metrics-adapter for Wolfi, and worked on its gitlab-runner packages, on contract with Chainguard (most of that work is in private repos). Lately I've been sending fixes to the Zelda Wind Waker HD and Mario Kart World recompilation projects. [All merged PRs](https://github.com/search?q=author%3APyronewbic+is%3Apr+is%3Amerged+-user%3APyronewbic&type=pullrequests)
 
-<details>
-<summary>Toolbox</summary>
-
-<table>
-<tr><td><b>Supply chain</b></td><td>Melange, apko, Wolfi, SBOM (Syft/CycloneDX), Cosign/Sigstore, SLSA, Binary Authorization</td></tr>
-<tr><td><b>Platform</b></td><td>Kubernetes, Helm, Istio, ArgoCD, Terraform, AWS/GCP/Azure</td></tr>
-<tr><td><b>Backend & mobile</b></td><td>TypeScript/Node.js, NestJS, PostgreSQL/PostGIS, Redis, React Native</td></tr>
-<tr><td><b>DevSecOps</b></td><td>Semgrep, ZAP, osv-scanner, Grype, DefectDojo, Vault</td></tr>
-<tr><td><b>AI & agents</b></td><td>MCP, LLM apps, evals, multi-agent review</td></tr>
-</table>
-
-</details>
-
 #### Earlier
 
-**Freelance, 2023-25** (Chainguard, Swym): zero-CVE FIPS and non-FIPS images across 20+ Wolfi packages; Clojure images rebuilt on Wolfi and apps moved from spot VMs to Kubernetes with ArgoCD (50% lower operating cost); serverless CI/CD on ECS Fargate (60% lower infrastructure cost).
-
-**Deloitte Digital, 2018-23**: DevSecOps lead for banking, government and healthcare clients. Golden repos and CI/CD templates cut pipeline onboarding from days to hours, and I built the EKS infrastructure for Sanjeevani Pariyojana, a COVID-era healthcare platform, at a 99.99% SLO.
+Freelance and contract work for Chainguard, Swym and independent clients (2023-25), Deloitte Digital as a DevSecOps lead (2018-23), and before that NFN Labs. The full history is on the [CV](https://kan.casa/cv/).
 
 #### Speaking
 
 - "0 CVE Images and Supply Chain Security with Chainguard", 10th World DevOps Summit, Bengaluru
 - "DevSecOps: How to Implement Secure Practices in CI/CD Pipelines, as well as Cluster Monitoring Tools", 7th World DevOps Summit, Bengaluru
+
+Slides on [kan.casa/talks](https://kan.casa/talks/).
 
 <sub>When bored: k3s on a Nintendo Switch. Under the hood it's just an ARM box with a screen.</sub>
