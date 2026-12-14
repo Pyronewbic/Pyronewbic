@@ -16,15 +16,6 @@ Everything below lives in more detail on **[kan.casa](https://kan.casa/)**: [CV]
 - [A Tahoe beta update corrupted my Mac, and Recovery would only reinstall the Golden Gate beta I'd deleted](https://kan.casa/writing/dfu-restore-macbook-pro-from-linux/)
 - [Measuring video start on 3G: medians, p90s and a bimodal surprise](https://kan.casa/writing/measuring-video-start-on-3g/)
 
-#### Now: Vikird
-
-Platform, backend and security lead on a client's early-stage product, on contract. Four case studies, anonymized:
-
-- [A supply chain that refuses unsigned images](https://kan.casa/work/signed-supply-chain/)
-- [AI agents that propose, and people who approve](https://kan.casa/work/agents-behind-gates/)
-- [A CDN that caches private media without deciding who sees it](https://kan.casa/work/private-media-edge/)
-- [Video that plays through on 3G](https://kan.casa/work/video-on-3g/)
-
 #### Building
 
 - **[Sluice](https://github.com/Pyronewbic/Sluice)**: run any project or coding agent in a non-root container behind a default-deny egress firewall, with a receipt of what it reached and what was blocked.
